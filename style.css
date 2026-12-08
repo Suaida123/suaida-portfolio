@@ -649,3 +649,26 @@ header {
     font-size: 13px;
     margin: 6px 0;
 }
+
+/* Project Buttons */
+.project-link {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 11px 20px;
+    background: #2563EB;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.project-link:hover {
+    background: #1D4ED8;
+    transform: translateY(-3px);
+}
+
+.project-link i {
+    margin-left: 6px;
+}
